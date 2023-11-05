@@ -55,3 +55,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## API Pages Collection
 (link removed)
 [Use import on Postman to get readonly access to the following private collection]
+
+## TODO:
+1. Testing
+    - Add more tests for the frontend components
+    - Add tests for the api pages
