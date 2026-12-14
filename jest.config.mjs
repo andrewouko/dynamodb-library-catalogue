@@ -8,10 +8,14 @@ const createJestConfig = nextJest({
 // Add any custom config to be passed to Jest
 /** @type {import('jest').Config} */
 const config = {
+  setupFiles: ["<rootDir>/jest.polyfills.js"],
   // Add more setup options before each test is run
   setupFilesAfterEnv: ["<rootDir>/jest.setup.ts"],
 
   testEnvironment: "jest-environment-jsdom",
+
+  // Use the Node builds of packages: Jest can't parse the browser ones
+  testEnvironmentOptions: { customExportConditions: ["node", "node-addons"] },
 
   coverageReporters: ["clover", "json", "lcov", ["text", { skipFull: true }]],
 
